@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/src/" />
   <Folder Name="/src/CinemaTickets/">
-    <Project Path="src/CinemaTickets/cinemaTickets.csproj" />
+    <Project Path="src/cinemaTickets/cinemaTickets.csproj" />
   </Folder>
 </Solution>
